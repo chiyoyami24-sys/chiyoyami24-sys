@@ -8,7 +8,7 @@
   <img src="https://komarev.com" />
 
   <!-- 3. QUOTE -->
-  <p><b><i>" Your quote goes here... "</i></b></p>
+  <p><b><i>"Even on the coldest days, I hope you find something warm enough to remind you that you're never alone. You deserve happiness, even in the smallest moments." — Shoto Todoroki ❄️❤️"</i></b></p>
 </div>
 
 <hr/>
