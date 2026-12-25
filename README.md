@@ -1,6 +1,6 @@
 <div align="center">
   <!-- 1. WIDE TOP BANNER -->
-  <img src="Todobaku.jpg" width="80%" />
+  <img src="💥 BakuTodo 🍰.jpg" width="80%" />
 
   <br/><br/>
 
