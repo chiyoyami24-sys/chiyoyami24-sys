@@ -15,7 +15,7 @@
   <tr>
     <td align="center" width="240">
       <img src="download%20(7).jpg" width="220" /><br/>
-      <img src="__bakugou_katsuki_and_todoroki_shoto_boku_no_hero_academia_drawn_by_muttdbk__c1ed1ad31aad4e755f44afa58f561532.jpg" /><br/>
+      <img src="todobaku.png" /><br/>
       <img src="download%20(5).jpg" width="220" />
     </td>
     <td valign="top">
