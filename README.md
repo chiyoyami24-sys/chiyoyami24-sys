@@ -33,11 +33,11 @@
 
     <!-- RIGHT SIDE: STACKED FIRE ALL THE WAY DOWN -->
     <td align="center" valign="top" width="85">
-      <img src="fire.jpg" width="75" /><br/>
-      <img src="fire.jpg" width="75" /><br/>
-      <img src="fire.jpg" width="75" /><br/>
-      <img src="fire.jpg" width="75" /><br/>
-      <img src="fire.jpg" width="75" />
+      <img src="Download premium image of Flame effect backgrounds fire black background_ about fire, pattern, smoke, black, and abstract 13604631.jpg" width="75" /><br/>
+      <img src="Download premium image of Flame effect backgrounds fire black background_ about fire, pattern, smoke, black, and abstract 13604631.jpg" width="75" /><br/>
+      <img src="Download premium image of Flame effect backgrounds fire black background_ about fire, pattern, smoke, black, and abstract 13604631.jpg" width="75" /><br/>
+      <img src="Download premium image of Flame effect backgrounds fire black background_ about fire, pattern, smoke, black, and abstract 13604631.jpg" width="75" /><br/>
+      <img src="Download premium image of Flame effect backgrounds fire black background_ about fire, pattern, smoke, black, and abstract 13604631.jpg" width="75" />
     </td>
 
     <!-- FAR RIGHT: BIO & LINKS BOX -->
