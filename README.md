@@ -1,6 +1,6 @@
 <div align="center">
   <!-- 1. TOP BANNER -->
-  <img src="💥 BakuTodo 🍰.jpg" width="100%" />
+  <img src="download%20(4).jpg" width="100%" />
 
   <br/><br/>
 
@@ -10,14 +10,37 @@
 
 <hr/>
 
-<!-- 3. MIDDLE SECTION: Stacked Eyes + Standing Characters (Left) & Bio Box (Right) -->
+<!-- 3. MAIN CHARACTER CARD WITH FULL-HEIGHT ICE & FIRE SIDES -->
 <table>
   <tr>
-    <td align="center" width="240">
-      <img src="download%20(7).jpg" width="220" /><br/>
-      <img src="todobaku.png" /><br/>
-      <img src="download%20(5).jpg" width="220" />
+    <!-- LEFT SIDE: STACKED ICE ALL THE WAY DOWN -->
+    <td align="center" valign="top" width="85">
+      <img src="ice.png" width="75" /><br/>
+      <img src="ice.png" width="75" /><br/>
+      <img src="ice.png" width="75" /><br/>
+      <img src="ice.png" width="75" /><br/>
+      <img src="ice.png" width="75" />
     </td>
+
+    <!-- CENTER STACK: Shoto Name -> Shoto Eyes -> Standing Characters -> Bakugo Eyes -> Katsuki Name -->
+    <td align="center" valign="top" width="215">
+      <img src="shoto-name.jpg" width="200" /><br/>
+      <img src="download%20(7).jpg" width="200" /><br/>
+      <img src="todobaku.png" width="200" /><br/>
+      <img src="download%20(5).jpg" width="200" /><br/>
+      <img src="katsuki-name.jpg" width="200" />
+    </td>
+
+    <!-- RIGHT SIDE: STACKED FIRE ALL THE WAY DOWN -->
+    <td align="center" valign="top" width="85">
+      <img src="fire.jpg" width="75" /><br/>
+      <img src="fire.jpg" width="75" /><br/>
+      <img src="fire.jpg" width="75" /><br/>
+      <img src="fire.jpg" width="75" /><br/>
+      <img src="fire.jpg" width="75" />
+    </td>
+
+    <!-- FAR RIGHT: BIO & LINKS BOX -->
     <td valign="top">
       <div align="center">
         ❄️ 🔥 ❤️‍🩹
@@ -29,7 +52,6 @@
         <b>» Interaction note.</b> im not the type to talk and start conversations.
       </blockquote>
       <br/>
-      <!-- 4. COLLAPSIBLE LINKS DROPDOWN -->
       <div align="center">
         <details>
           <summary><b>Click for decomytree, colormytree, and other...</b></summary>
@@ -41,4 +63,5 @@
     </td>
   </tr>
 </table>
+
 
