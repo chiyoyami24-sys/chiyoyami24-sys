@@ -1,6 +1,6 @@
 <div align="center">
   <!-- 1. WIDE TOP BANNER -->
-  <img src="download%20(3).jpg" width="100%" />
+  <img src="download%20(3).jpg" width="90%" />
 
   <br/><br/>
 
