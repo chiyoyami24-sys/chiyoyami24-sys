@@ -1,6 +1,6 @@
 <div align="center">
   <!-- 1. WIDE TOP BANNER -->
-  <img src="download%20(1).jpg" width="100%" />
+  <img src="download%20(3).jpg" width="100%" />
 
   <br/><br/>
 
@@ -20,10 +20,10 @@
 
 <!-- 5. BIO & BOUNDARIES BOX -->
 <blockquote>
-  <b>» Pronouns & basics.</b> Add your pronouns, age range, or main character info.<br/>
+  <b>» Pronouns & basics.</b> her/she, or main character info.<br/>
   <b>» Fandoms & ships.</b> TodoBaku / MHA / Pony Town.<br/>
   <b>» DNI / Boundaries.</b> Keep it short and clear.<br/>
-  <b>» Interaction note.</b> Mention how people should approach you in-game.
+  <b>» Interaction note.</b> im not the type to talk and start conversations.
 </blockquote>
 
 <!-- 6. COLLAPSIBLE LINKS DROPDOWN -->
