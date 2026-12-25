@@ -15,20 +15,20 @@
   <tr>
     <!-- LEFT SIDE: STACKED ICE ALL THE WAY DOWN -->
     <td align="center" valign="top" width="85">
-      <img src="ice.png" width="75" /><br/>
-      <img src="ice.png" width="75" /><br/>
-      <img src="ice.png" width="75" /><br/>
-      <img src="ice.png" width="75" /><br/>
-      <img src="ice.png" width="75" />
+      <img src="download (13).jpg" width="75" /><br/>
+      <img src="download (13).jpg" width="75" /><br/>
+      <img src="download (13).jpg" width="75" /><br/>
+      <img src="download (13).jpg" width="75" /><br/>
+      <img src="download (13).jpg" width="75" />
     </td>
 
     <!-- CENTER STACK: Shoto Name -> Shoto Eyes -> Standing Characters -> Bakugo Eyes -> Katsuki Name -->
     <td align="center" valign="top" width="215">
-      <img src="shoto-name.jpg" width="200" /><br/>
+      <img src="Name Todoroki Shoto.jpg" width="200" /><br/>
       <img src="download%20(7).jpg" width="200" /><br/>
       <img src="todobaku.png" width="200" /><br/>
       <img src="download%20(5).jpg" width="200" /><br/>
-      <img src="katsuki-name.jpg" width="200" />
+      <img src="KATSUKI BAKUGOU HEADER.jpg" width="200" />
     </td>
 
     <!-- RIGHT SIDE: STACKED FIRE ALL THE WAY DOWN -->
