@@ -9,10 +9,11 @@
 <table>
   <tr>
     <td align="center" valign="middle" width="120">
-      <img src="ice%20cubes.png" width="95" /><br/>
+      <img src="ice%20cubes.png" width="65" /><br/>
       <img src="download%20(9).jpg" width="110" /><br/>
       <img src="download%20(9).jpg" width="110" /><br/>
-      <img src="ice%20cubes.png" width="95" />
+      <img src="download%20(9).jpg" width="110" /><br/>
+      <img src="ice%20cubes.png" width="65" />
     </td>
     <td align="center" valign="top" width="195">
       <img src="Name%20Todoroki%20Shoto.jpg" width="185" /><br/>
