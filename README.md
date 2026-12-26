@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/d12c2f47-b79d-4979-90a8-3c3860ae825b
+
 <div align="center">
   <img src="💥 BakuTodo 🍰.jpg" width="100%" />
   <br/><br/>
@@ -27,10 +31,9 @@
     </td>
     <td valign="top" width="400">
 
-[https://github.com](https://github.com/user-attachments/assets/68c40d0c-462d-4936-843c-aa4e6be612db
-)
+https://github.com/user-attachments/assets/d12c2f47-b79d-4979-90a8-3c3860ae825b
 
-https://github.com/user-attachments/assets/2bfad815-cf9c-4c9d-af66-936d66ed01d7
+https://github.com/user-attachments/assets/b6633e74-6b70-487d-94a4-9f0185e0d466
 
   </td>
     <td valign="middle" align="center">
