@@ -5,8 +5,18 @@
 </div>
 
 <p align="left">
+  <img align="left" src="download (1).jpg" width="160" />
+  <br/><br/>
+ <p><b><i>"where's your perso-"</i></b></p>
+
+<p align="left">
   <img align="left" src="One More Hour….jpg" width="160" />
   <br/><br/>
-$\color{#8B0000}{\textbf{\textit{"you will never know my personal info"}}}$
+$\color{#8B0000}{\textbf{\textit{"no"}}}$
+
+ <p align="left">
+  <img align="left" src="download (1).jpg" width="160" />
+  <br/><br/>
+ <p><b><i>"..."</i></b></p>
 
 <br clear="left"/>
