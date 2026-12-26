@@ -9,11 +9,11 @@
 <table>
   <tr>
     <td align="center" valign="top" width="85">
-      <img src="download%20(13).jpg" width="75" /><br/>
-      <img src="download%20(13).jpg" width="75" /><br/>
-      <img src="download%20(13).jpg" width="75" /><br/>
-      <img src="download%20(13).jpg" width="75" /><br/>
-      <img src="download%20(13).jpg" width="75" />
+      <img src="ice cubes.png" width="75" /><br/>
+      <img src="ice cubes.png" width="75" /><br/>
+      <img src="ice cubes.png" width="75" /><br/>
+      <img src="ice cubes.png" width="75" /><br/>
+      <img src="ice cubes.png" width="75" />
     </td>
     <td align="center" valign="top" width="215">
       <img src="Name%20Todoroki%20Shoto.jpg" width="200" /><br/>
@@ -23,11 +23,11 @@
       <img src="KATSUKI%20BAKUGOU%20HEADER.jpg" width="200" />
     </td>
     <td align="center" valign="top" width="85">
-      <img src="Download%20premium%20image%20of%20Flame%20effect%20backgrounds%20fire%20black%20background_%20about%20fire,%20pattern,%20smoke,%20black,%20and%20abstract%2013604631.jpg" width="75" /><br/>
-      <img src="Download%20premium%20image%20of%20Flame%20effect%20backgrounds%20fire%20black%20background_%20about%20fire,%20pattern,%20smoke,%20black,%20and%20abstract%2013604631.jpg" width="75" /><br/>
-      <img src="Download%20premium%20image%20of%20Flame%20effect%20backgrounds%20fire%20black%20background_%20about%20fire,%20pattern,%20smoke,%20black,%20and%20abstract%2013604631.jpg" width="75" /><br/>
-      <img src="Download%20premium%20image%20of%20Flame%20effect%20backgrounds%20fire%20black%20background_%20about%20fire,%20pattern,%20smoke,%20black,%20and%20abstract%2013604631.jpg" width="75" /><br/>
-      <img src="Download%20premium%20image%20of%20Flame%20effect%20backgrounds%20fire%20black%20background_%20about%20fire,%20pattern,%20smoke,%20black,%20and%20abstract%2013604631.jpg" width="75" />
+      <img src="ice cubes.png" /><br/>
+      <img src="ice cubes.png" width="75" /><br/>
+      <img src="ice cubes.png" /><br/>
+      <img src="ice cubes.png" width="75" /><br/>
+      <img src="ice cubes.png" width="75" />
     </td>
     <td valign="top">
       <div align="center">❄️ 🔥 ❤️‍🩹</div>
