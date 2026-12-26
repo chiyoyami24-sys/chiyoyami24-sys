@@ -1,50 +1,36 @@
 <div align="center">
-  <!-- 1. TOP BANNER -->
-  <img src="💥 BakuTodo 🍰.jpg" width="100%" />
-
+  <img src="download%20(1).jpg" width="100%" />
   <br/><br/>
-
-  <!-- 2. QUOTE -->
   <p><b><i>"Even on the coldest days, I hope you find something warm enough to remind you that you're never alone. You deserve happiness, even in the smallest moments." — Shoto Todoroki ❄️ ❤️</i></b></p>
 </div>
 
 <hr/>
 
-<!-- 3. MAIN CHARACTER CARD WITH FULL-HEIGHT ICE & FIRE SIDES -->
 <table>
   <tr>
-    <!-- LEFT SIDE: STACKED ICE ALL THE WAY DOWN -->
     <td align="center" valign="top" width="85">
-      <img src="download (13).jpg" width="75" /><br/>
-      <img src="download (13).jpg" width="75" /><br/>
-      <img src="download (13).jpg" width="75" /><br/>
-      <img src="download (13).jpg" width="75" /><br/>
-      <img src="download (13).jpg" width="75" />
+      <img src="download%20(13).jpg" width="75" /><br/>
+      <img src="download%20(13).jpg" width="75" /><br/>
+      <img src="download%20(13).jpg" width="75" /><br/>
+      <img src="download%20(13).jpg" width="75" /><br/>
+      <img src="download%20(13).jpg" width="75" />
     </td>
-
-    <!-- CENTER STACK: Shoto Name -> Shoto Eyes -> Standing Characters -> Bakugo Eyes -> Katsuki Name -->
     <td align="center" valign="top" width="215">
-      <img src="Name Todoroki Shoto.jpg" width="200" /><br/>
+      <img src="Name%20Todoroki%20Shoto.jpg" width="200" /><br/>
       <img src="download%20(7).jpg" width="200" /><br/>
       <img src="todobaku.png" width="200" /><br/>
       <img src="download%20(5).jpg" width="200" /><br/>
-      <img src="KATSUKI BAKUGOU HEADER.jpg" width="200" />
+      <img src="KATSUKI%20BAKUGOU%20HEADER.jpg" width="200" />
     </td>
-
-    <!-- RIGHT SIDE: STACKED FIRE ALL THE WAY DOWN -->
     <td align="center" valign="top" width="85">
-      <img src="Download premium image of Flame effect backgrounds fire black background_ about fire, pattern, smoke, black, and abstract 13604631.jpg" width="75" /><br/>
-      <img src="Download premium image of Flame effect backgrounds fire black background_ about fire, pattern, smoke, black, and abstract 13604631.jpg" width="75" /><br/>
-      <img src="Download premium image of Flame effect backgrounds fire black background_ about fire, pattern, smoke, black, and abstract 13604631.jpg" width="75" /><br/>
-      <img src="Download premium image of Flame effect backgrounds fire black background_ about fire, pattern, smoke, black, and abstract 13604631.jpg" width="75" /><br/>
-      <img src="Download premium image of Flame effect backgrounds fire black background_ about fire, pattern, smoke, black, and abstract 13604631.jpg" width="75" />
+      <img src="Download%20premium%20image%20of%20Flame%20effect%20backgrounds%20fire%20black%20background_%20about%20fire,%20pattern,%20smoke,%20black,%20and%20abstract%2013604631.jpg" width="75" /><br/>
+      <img src="Download%20premium%20image%20of%20Flame%20effect%20backgrounds%20fire%20black%20background_%20about%20fire,%20pattern,%20smoke,%20black,%20and%20abstract%2013604631.jpg" width="75" /><br/>
+      <img src="Download%20premium%20image%20of%20Flame%20effect%20backgrounds%20fire%20black%20background_%20about%20fire,%20pattern,%20smoke,%20black,%20and%20abstract%2013604631.jpg" width="75" /><br/>
+      <img src="Download%20premium%20image%20of%20Flame%20effect%20backgrounds%20fire%20black%20background_%20about%20fire,%20pattern,%20smoke,%20black,%20and%20abstract%2013604631.jpg" width="75" /><br/>
+      <img src="Download%20premium%20image%20of%20Flame%20effect%20backgrounds%20fire%20black%20background_%20about%20fire,%20pattern,%20smoke,%20black,%20and%20abstract%2013604631.jpg" width="75" />
     </td>
-
-    <!-- FAR RIGHT: BIO & LINKS BOX -->
     <td valign="top">
-      <div align="center">
-        ❄️ 🔥 ❤️‍🩹
-      </div>
+      <div align="center">❄️ 🔥 ❤️‍🩹</div>
       <blockquote>
         <b>» Pronouns & basics.</b> her/she<br/>
         <b>» Fandoms & ships.</b> TodoBaku / MHA / Pony Town.<br/>
@@ -63,5 +49,6 @@
     </td>
   </tr>
 </table>
+
 
 
