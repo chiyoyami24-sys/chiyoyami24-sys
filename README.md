@@ -12,7 +12,7 @@
     <td valign="top">
       <table>
         <tr>
-          <td><img src="Thinking.jpg" width="160" /></td>
+          <td><img src="HUH.jpg" width="160" /></td>
           <td><b><i>"where's your perso-"</i></b></td>
         </tr>
         <tr>
