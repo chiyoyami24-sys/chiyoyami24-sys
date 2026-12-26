@@ -7,6 +7,6 @@
 <p align="left">
   <img align="left" src="One More Hour….jpg" width="160" />
   <br/><br/>
- <p><b><i>"you will never know my personal info"</i></b></p>
+$\color{red}{\textbf{\textit{"you will never know my personal info"}}}$
 
 <br clear="left"/>
