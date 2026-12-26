@@ -38,3 +38,25 @@ https://github.com/user-attachments/assets/2bfad815-cf9c-4c9d-af66-936d66ed01d7
     </td>
   </tr>
 </table>
+
+<br/>
+
+<div align="center">
+
+<details>
+  <summary><b>Click for deco my tree and color my tree...</b></summary>
+  <br/>
+  <a href="(https://decomytree.com/home?hashedId=M3uIYpuXEIVT)">🎄 Deco My Tree</a><br/>
+  <a href="(https://colormytree.me/2026/01MANCBHQ7GC6D5CWR2NN16TWC)">🎨 Color My Tree</a><br/>
+  <i>(no atabook yet, still trying to figure out how to use them and make one!)</i>
+</details>
+
+<br/><br/>
+
+<p>
+  <b><i>"first time using github."</i></b><br/>
+  <b>who helped me?:</b> Google <i>"i asked what i want to design and it helps me design"</i>
+</p>
+
+</div>
+
