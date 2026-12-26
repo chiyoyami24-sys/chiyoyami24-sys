@@ -9,9 +9,10 @@
 <table>
   <tr>
     <td align="center" valign="middle" width="120">
+      <img src="ice%20cubes.png" width="95" /><br/>
       <img src="download%20(9).jpg" width="110" /><br/>
       <img src="download%20(9).jpg" width="110" /><br/>
-      <img src="download%20(9).jpg" width="110" />
+      <img src="ice%20cubes.png" width="95" />
     </td>
     <td align="center" valign="top" width="195">
       <img src="Name%20Todoroki%20Shoto.jpg" width="185" /><br/>
@@ -41,8 +42,6 @@
           <a href="https://decomytree.net">Decomytree</a> • 
           <a href="https://colormytree.me">Colormytree</a>
         </details>
-        <br/><br/>
-        <img src="ice%20cubes.png" width="200" />
       </div>
     </td>
   </tr>
