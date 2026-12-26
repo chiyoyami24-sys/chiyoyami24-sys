@@ -42,7 +42,7 @@ https://github.com/user-attachments/assets/2bfad815-cf9c-4c9d-af66-936d66ed01d7
 <div align="center">
   <br>
   <p><b><i>"i have 2 bakutoes" - pony town pic</i></b></p>
-  <img src="i have two bakutoes.png" width="400" alt="i have 2 bakutoes">
+  <img src="i have 2 bakugoes.png" width="400" alt="i have 2 bakutoes">
 </div>
 
 <br/>
