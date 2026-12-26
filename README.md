@@ -23,11 +23,11 @@
       <img src="KATSUKI%20BAKUGOU%20HEADER.jpg" width="200" />
     </td>
     <td align="center" valign="top" width="85">
-      <img src="ice cubes.png" /><br/>
-      <img src="ice cubes.png" width="75" /><br/>
-      <img src="ice cubes.png" /><br/>
-      <img src="ice cubes.png" width="75" /><br/>
-      <img src="ice cubes.png" width="75" />
+      <img src="fire.png" /><br/>
+      <img src="fire.png" width="75" /><br/>
+      <img src="fire.png" /><br/>
+      <img src="fire.png" width="75" /><br/>
+      <img src="fire.png" width="75" />
     </td>
     <td valign="top">
       <div align="center">❄️ 🔥 ❤️‍🩹</div>
