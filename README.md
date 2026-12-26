@@ -14,8 +14,8 @@
     <td>$\color{#8B0000}{\textbf{\textit{"no"}}}$</td>
   </tr>
   <tr>
-    <td><img src="one from number jacks!☆☆.jpg" width="160" /></td>
-    <td><b><i>"okay..."</i></b></td>
+    <td><img src="minion meme.jpg" width="160" /></td>
+    <td><b><i>"..."</i></b></td>
   </tr>
 </table>
 
