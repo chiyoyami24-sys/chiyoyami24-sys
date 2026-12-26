@@ -7,7 +7,7 @@
 <hr/>
 
 <td align="center" valign="middle" width="145">
-      <img src="ice-streak.png" width="140" />
+      <img src="download (9).jpg" width="140" />
     </td>
     <td align="center" valign="top" width="195">
       <img src="Name%20Todoroki%20Shoto.jpg" width="185" /><br/>
