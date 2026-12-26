@@ -8,8 +8,10 @@
 
 <table>
   <tr>
-    <td align="center" valign="middle" width="145">
-      <img src="download%20(9).jpg" width="140" />
+    <td align="center" valign="middle" width="120">
+      <img src="download%20(9).jpg" width="110" /><br/>
+      <img src="download%20(9).jpg" width="110" /><br/>
+      <img src="download%20(9).jpg" width="110" />
     </td>
     <td align="center" valign="top" width="195">
       <img src="Name%20Todoroki%20Shoto.jpg" width="185" /><br/>
@@ -18,8 +20,10 @@
       <img src="katsuki.jpg" width="185" /><br/>
       <img src="KATSUKI%20BAKUGOU%20HEADER.jpg" width="185" />
     </td>
-    <td align="center" valign="middle" width="145">
-      <img src="fire.png" width="140" />
+    <td align="center" valign="middle" width="120">
+      <img src="fire.png" width="110" /><br/>
+      <img src="fire.png" width="110" /><br/>
+      <img src="fire.png" width="110" />
     </td>
     <td valign="top">
       <div align="center">❄️ 🔥 ❤️‍🩹</div>
