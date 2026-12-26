@@ -7,7 +7,6 @@
 <p align="left">
   <img align="left" src="One More Hour….jpg" width="160" />
   <br/><br/>
-  <img src="https://demolab.com" alt="you will never know my personal info" />
-</p>
+ <p><b><i>"you will never know my personal info"</i></b></p>
 
 <br clear="left"/>
