@@ -1,13 +1,15 @@
 <div align="center">
-  <img src="💥 BakuTodo 🍰.jpg" width="100%" />
+  <img src="✴️BakuTodo💥.jpg" width="100%" />
   <br/><br/>
   <p><b><i>"Even on the coldest days, I hope you find something warm enough to remind you that you're never alone. You deserve happiness, even in the smallest moments." — Shoto Todoroki ❄️ ❤️</i></b></p>
 </div>
 
 <hr/>
 
-<td align="center" valign="middle" width="145">
-      <img src="download (9).jpg" width="140" />
+<table>
+  <tr>
+    <td align="center" valign="middle" width="145">
+      <img src="download%20(9).jpg" width="140" />
     </td>
     <td align="center" valign="top" width="195">
       <img src="Name%20Todoroki%20Shoto.jpg" width="185" /><br/>
