@@ -16,11 +16,11 @@
       <img src="ice%20cubes.png" width="65" />
     </td>
     <td align="center" valign="top" width="195">
-      <img src="Name%20Todoroki%20Shoto.jpg" width="185" /><br/>
+      <b>❄️ 𝐓𝐨𝐝𝐨𝐫𝐨𝐤𝐢 𝐒𝐡𝐨𝐭𝐨 🔥</b><br/>
       <img src="Shoto.jpg" width="185" /><br/>
       <img src="todobaku.png" width="185" /><br/>
       <img src="katsuki.jpg" width="185" /><br/>
-      <img src="KATSUKI%20BAKUGOU%20HEADER.jpg" width="185" />
+       <b>💥 𝐊𝐚𝐭𝐬𝐮𝐤𝐢 𝐁𝐚𝐤𝐮𝐠𝐨 💥</b><br/>
     </td>
     <td align="center" valign="middle" width="120">
       <img src="download (13).jpg" width="65" /><br/>
