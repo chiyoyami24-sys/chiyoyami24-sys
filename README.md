@@ -23,9 +23,11 @@
       <img src="KATSUKI%20BAKUGOU%20HEADER.jpg" width="185" />
     </td>
     <td align="center" valign="middle" width="120">
+      <img src="download (13).jpg" width="65" /><br/>
       <img src="fire.png" width="110" /><br/>
       <img src="fire.png" width="110" /><br/>
       <img src="fire.png" width="110" />
+      <img src="download (13).jpg" width="65" /><br/>
     </td>
     <td valign="top">
       <div align="center">❄️ 🔥 ❤️‍🩹</div>
