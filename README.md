@@ -9,11 +9,14 @@
 <table>
   <tr>
     <td align="center" valign="top" width="85">
-      <img src="ice cubes.png" width="75" /><br/>
-      <img src="ice cubes.png" width="75" /><br/>
-      <img src="ice cubes.png" width="75" /><br/>
-      <img src="ice cubes.png" width="75" /><br/>
-      <img src="ice cubes.png" width="75" />
+      <img src="ice%20cubes.png" width="75" /><br/>
+      <img src="ice%20cubes.png" width="75" /><br/>
+      <img src="ice%20cubes.png" width="75" /><br/>
+      <img src="ice%20cubes.png" width="75" /><br/>
+      <img src="ice%20cubes.png" width="75" /><br/>
+      <img src="ice%20cubes.png" width="75" /><br/>
+      <img src="ice%20cubes.png" width="75" /><br/>
+      <img src="ice%20cubes.png" width="75" />
     </td>
     <td align="center" valign="top" width="215">
       <img src="Name%20Todoroki%20Shoto.jpg" width="200" /><br/>
@@ -23,11 +26,7 @@
       <img src="KATSUKI%20BAKUGOU%20HEADER.jpg" width="200" />
     </td>
     <td align="center" valign="top" width="85">
-      <img src="fire.png" /><br/>
-      <img src="fire.png" width="75" /><br/>
-      <img src="fire.png" /><br/>
-      <img src="fire.png" width="75" /><br/>
-      <img src="fire.png" width="75" />
+      <img src="fire.png" width="80" height="620" />
     </td>
     <td valign="top">
       <div align="center">❄️ 🔥 ❤️‍🩹</div>
@@ -42,13 +41,10 @@
         <details>
           <summary><b>Click for decomytree, colormytree, and other...</b></summary>
           <br/>
-          <a href="https://decomytree.net">Decomytree</a> • 
-          <a href="https://colormytree.me">Colormytree</a>
+          <a href="https://decomytree.net/t/phzskshn">Decomytree</a> • 
+          <a href="https://colormytree.me/2026/01MANCBHQ7GC6D5CWR2NN16TWC">Colormytree</a>
         </details>
       </div>
     </td>
   </tr>
 </table>
-
-
-
