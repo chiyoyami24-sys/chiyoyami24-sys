@@ -17,6 +17,6 @@ $\color{#8B0000}{\textbf{\textit{"no"}}}$
  <p align="left">
   <img align="left" src="one from number jacks!☆☆.jpg" width="160" />
   <br/><br/>
- <p><b><i>"..."</i></b></p>
+ <p><b><i>"okay..."</i></b></p>
 
 <br clear="left"/>
