@@ -1,7 +1,3 @@
-
-
-https://github.com/user-attachments/assets/d12c2f47-b79d-4979-90a8-3c3860ae825b
-
 <div align="center">
   <img src="💥 BakuTodo 🍰.jpg" width="100%" />
   <br/><br/>
