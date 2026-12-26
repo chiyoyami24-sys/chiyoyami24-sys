@@ -51,8 +51,8 @@ https://github.com/user-attachments/assets/b6633e74-6b70-487d-94a4-9f0185e0d466
 <details>
   <summary><b>Click for deco my tree and color my tree...</b></summary>
   <br/>
-  <a href="(https://decomytree.com/home?hashedId=M3uIYpuXEIVT)">🎄 Deco My Tree</a><br/>
-  <a href="(https://colormytree.me/2026/01MANCBHQ7GC6D5CWR2NN16TWC)">🎨 Color My Tree</a><br/>
+  <a href="https://decomytree.com/home?hashedId=M3uIYpuXEIVT">🎄 Deco My Tree</a><br/>
+  <a href="https://colormytree.me/2026/01MANCBHQ7GC6D5CWR2NN16TWC">🎨 Color My Tree</a><br/>
   <i>(no atabook yet, still trying to figure out how to use them and make one!)</i>
 </details>
 
