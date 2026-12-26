@@ -19,7 +19,7 @@
       <img src="Name%20Todoroki%20Shoto.jpg" width="200" /><br/>
       <img src="Shoto.jpg" width="200" /><br/>
       <img src="todobaku.png" width="200" /><br/>
-      <img src="Shoto.jpg" width="200" /><br/>
+      <img src="katsuki.jpg" width="200" /><br/>
       <img src="KATSUKI%20BAKUGOU%20HEADER.jpg" width="200" />
     </td>
     <td align="center" valign="top" width="85">
