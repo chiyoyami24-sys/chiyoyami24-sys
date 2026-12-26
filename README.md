@@ -23,6 +23,9 @@
 
 https://github.com/user-attachments/assets/2bfad815-cf9c-4c9d-af66-936d66ed01d7
 
-   </td>
+  </td>
+    <td valign="middle" align="center">
+      <b><i>🧊💢"these are my favorite TODOBAKU edits!"🔥💥</i></b>
+    </td>
   </tr>
 </table>
