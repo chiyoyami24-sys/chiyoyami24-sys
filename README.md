@@ -41,6 +41,8 @@
           <a href="https://decomytree.net">Decomytree</a> • 
           <a href="https://colormytree.me">Colormytree</a>
         </details>
+        <br/><br/>
+        <img src="ice%20cubes.png" width="180" />
       </div>
     </td>
   </tr>
