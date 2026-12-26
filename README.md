@@ -7,7 +7,7 @@
           <td><b><i>"where's your perso-"</i></b></td>
         </tr>
         <tr>
-          <td><img src="One More Hour....jpg" width="160" /></td>
+          <td><img src="One More Hour….jpg" width="160" /></td>
           <td>$\color{#8B0000}{\textbf{\textit{"no"}}}$</td>
         </tr>
         <tr>
