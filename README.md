@@ -42,7 +42,7 @@
           <a href="https://colormytree.me">Colormytree</a>
         </details>
         <br/><br/>
-        <img src="ice%20cubes.png" width="180" />
+        <img src="ice%20cubes.png" width="200" />
       </div>
     </td>
   </tr>
